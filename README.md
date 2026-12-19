@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FastAPI Build Steps
 
 Follow these steps in order. Commands are run from the project root unless shown otherwise. Create only the parts required by the interview task.
@@ -1043,3 +1044,6 @@ fastapi-app/
 12. Register router prefixes once and inspect OpenAPI paths.
 13. Test against a separate database.
 14. Verify migrations, tests, authorization, error responses, and secret handling.
+=======
+# AuthService
+>>>>>>> 5b75e7426cca738777f123aa90936f1b3b00cb75
